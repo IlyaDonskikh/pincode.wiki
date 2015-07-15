@@ -1,4 +1,5 @@
 ## Sending a message
+Select gateway and update sender params.
 
 ### Clickatell
 
